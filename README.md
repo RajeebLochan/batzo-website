@@ -24,7 +24,7 @@ This website showcases two of our flagship products with easy **Buy on Amazon** 
 ## 🛠️ Tech Stack
 - **Frontend:** React (Functional Components + Hooks)
 - **Styling:** Tailwind CSS
-- **Icons:** React Icons
+- **Icons:** Inline SVG (no icon library)
 - **Deployment:** Vercel / Netlify / GitHub Pages
 
 ---
